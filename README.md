@@ -2,7 +2,7 @@
 
 A browser rhythm and strategy game inspired by **Busójárás**, the carnival in Mohács, Hungary, where people in wooden masks make noise to chase winter away.
 
-**Play:** ADD_YOUR_LINK_HERE
+**Play:** https://busobash.netlify.app
 
 ## Objective
 Run through a frozen town, survive the Winter Monster and reach the spring festival.
