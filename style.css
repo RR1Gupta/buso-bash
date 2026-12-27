@@ -1,0 +1,56 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#14204a}
+canvas{display:block;width:100vw;height:100vh;height:100dvh}
+button{font:700 1.2rem Georgia,serif;border:3px solid #fff;border-radius:40px;padding:14px 26px;cursor:pointer;box-shadow:0 6px 18px #0007;touch-action:manipulation}
+#drum,#bell{position:fixed;bottom:14px}
+#drum{left:14px;background:#d9412b;color:#fff}
+#bell{right:14px;background:#ffd23f;color:#3a2208}
+#menu{position:fixed;left:0;right:0;top:40%;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;pointer-events:none}
+#menu button{pointer-events:auto;background:#2f9e5b;color:#fff}
+#menu #save{background:#7b4bc4}
+[hidden]{display:none!important}
+#drum,#bell{bottom:8px;padding:10px 22px}
+#drum{left:auto;right:calc(50% + 8px)}
+#bell{right:auto;left:calc(50% + 8px)}
+#fire{position:fixed;bottom:100px;left:14px;background:#ff7a00;color:#fff}
+#menu{top:34%}
+#menu #how{background:#2f62c4}
+#help{box-sizing:border-box;width:min(520px,92vw);max-height:86vh;max-height:86dvh;overflow:auto;border:3px solid #fff;border-radius:20px;padding:20px 24px;background:#14204a;color:#fff;font:1rem/1.45 Georgia,serif}
+#help::backdrop{background:#0009}
+#help h2{margin:0;color:#ffe27a}
+#help h3{margin:14px 0 4px;color:#ffe27a;font-size:1.05rem}
+#help p,#help ul{margin:0}
+#help ul{padding-left:20px}
+#help form{position:sticky;top:0;float:right}
+#help form button{width:44px;height:44px;padding:0;background:#d9412b;color:#fff}
+#tools{position:fixed;top:10px;right:10px;display:flex;gap:8px}
+#tools button{width:48px;height:48px;padding:0;background:#14204acc;color:#fff}
+#levels{flex-basis:100%;display:flex;gap:8px;justify-content:center}
+#menu #levels button{background:#14204a;font-size:1rem;padding:8px 18px}
+#menu #levels button[aria-pressed=true]{background:#ffd23f;color:#3a2208}
+#drum.hit,#bell.hit{transform:scale(.9);filter:brightness(1.4)}
+#menu{top:30%;gap:8px}
+#stages{flex-basis:100%;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#menu #stages button{background:#2f62c4;font-size:1rem;padding:8px 14px}
+#menu #stages button[aria-pressed=true]{background:#ffd23f;color:#3a2208}
+#menu #stages button:disabled{background:#4a5070;color:#ccd;cursor:not-allowed}
+#menu{top:34%}
+#tools #home{width:auto;padding:0 16px;font-size:1rem}
+#menu #back{background:#4a5070}
+#menu #levels button,#menu #stages button{font-size:1.2rem;padding:12px 24px}
+#menu #next{background:#d9412b}
+#menu #back,#menu #next{min-width:140px}
+@media (max-width:600px),(max-height:500px){
+  #menu button,#menu #stages button,#menu #levels button{box-sizing:border-box;height:56px;padding:0 6px;font-size:1.05rem;white-space:nowrap}
+  #menu #stages button,#menu #back,#menu #next{width:min(44vw,200px)}
+  #menu #levels button{width:min(29vw,150px)}
+  #menu #go,#menu #how,#menu #save{width:min(72vw,280px)}
+  #stages{padding:0 2vw}
+  #drum,#bell{box-sizing:border-box;width:min(45vw,220px);height:72px;padding:0;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+  #drum small,#bell small{display:none}
+}
+@media (max-height:500px){
+  #menu{top:40%}
+  #menu button,#menu #stages button,#menu #levels button{height:44px}
+  #menu #stages button{width:150px}
+  #drum,#bell{height:56px;bottom:8px}
+}
