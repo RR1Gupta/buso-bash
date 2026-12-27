@@ -1,100 +1,230 @@
 # Busó Bash
 
-**Busó Bash** is a browser-based rhythm game inspired by **Busójárás**, the traditional winter carnival celebrated in Mohács, Hungary. Players help bring spring back to a frozen village by matching drum and bell beats, rescuing villagers, and facing the Winter Monster.
+**A festival-inspired rhythm game built with HTML, CSS, JavaScript and Canvas 2D.**
 
-**[▶ Play Busó Bash](https://wonderful-starship-1fc22f.netlify.app/)**
+[**▶ Play Busó Bash — Live Demo**](https://wonderful-starship-1fc22f.netlify.app/)
 
-> The game runs in a modern web browser. No installation is required.
+Busó Bash is a browser game inspired by **Busójárás**, the traditional end-of-winter carnival of Mohács, Hungary. The player helps a frozen town welcome spring by matching drum and bell rhythms, rescuing villagers and defeating the Winter Monster.
 
-## About the Game
+No account, installation or build process is required. Open the live demo in a modern browser and play.
 
-Busójárás is known for its distinctive wooden masks, woolly costumes, loud music, and lively celebrations that mark the end of winter. Busó Bash turns that festive spirit into a rhythm-based game.
+---
 
-Follow the beat, keep the monster at bay, and help the village welcome spring.
+## 1. The idea and cultural inspiration
 
-## How to Play
+Busójárás is a six-day carnival held in Mohács in southern Hungary near the end of winter. It is known for the **busós**: participants wearing distinctive carved wooden masks and large, shaggy woollen cloaks. Music, dancing, processions, noise-making and community celebrations are important parts of the tradition.
 
-1. Choose a difficulty and an available level.
-2. Watch the incoming rhythm marks and press the matching action when each mark reaches the timing zone.
-3. Use the **drum** and **bell** actions in the correct sequence.
-4. Avoid missed or incorrect beats: each miss costs one heart.
-5. Keep at least one heart until the end of the level to win.
+The festival represents saying goodbye to winter and welcoming spring. It is also a living cultural tradition connected to community identity and the passing of craft skills, including mask-making, between generations. UNESCO added the Busó festivities at Mohács to its Representative List of the Intangible Cultural Heritage of Humanity in **2009**.
+
+Busó Bash translates some of these ideas into a playful digital experience:
+- The masked busó character is the player's festival hero.
+- Drum and bell actions turn the festival's lively sound and rhythm into the main game mechanic.
+- The Winter Monster represents winter in the game's fictional story.
+- The frozen village gradually becomes warmer and more colourful as the player succeeds.
+- Villager rescues, celebrations and stage rewards represent community participation and renewal.
+
+**Cultural note:** Busó Bash is an original game inspired by the festival; it is not a simulation or an official representation of the real Busójárás ceremony. The four game stages are fictional game environments, not four real festival locations.
+
+Learn more: [UNESCO — Busó festivities at Mohács](https://ich.unesco.org/en/RL/busojaras-at-mohacs-masked-end-of-winter-carnival-custom-00252).
+
+---
+
+## 2. How to play
+
+1. Select **Start the game**.
+2. Choose a difficulty: Easy, Normal or Hard.
+3. Select an unlocked stage.
+4. Watch the rhythm marks move towards the white timing zone.
+5. Press the matching action when a mark reaches the zone:
+   - **Drum:** Space or Left Arrow
+   - **Bell:** Enter or Right Arrow
+6. Avoid missing notes. You begin with six hearts, and a missed or incorrect note costs a heart.
+7. Keep at least one heart until the rhythm sequence ends to clear the stage.
+
+You can also use the on-screen Drum and Bell buttons on a touch device.
+
+### Bonuses and progression
+
+- **Combo:** Accurate consecutive hits build a streak. Every eight successful hits add a busó, award bonus points and restore a heart (up to the six-heart limit).
+- **Golden marks:** Special notes award 1,000 points and restore a heart.
+- **Villager rescue:** When a frozen villager appears, click/tap the villager or press Space/Enter to rescue them. A rescue awards 300 points.
+- **Spring Rush:** A successful rescue starts a five-second bonus period in which taps earn extra points.
+- **Stage rewards:** Clear stages to earn medals, a trophy and finally a crown. Completing a stage unlocks the next stage.
+- **Final showdown:** The last stage ends with a Winter Monster sequence. Match the final rhythm notes to reduce the monster's power.
+- **Postcard:** After winning, use **Save postcard** to save an image of the game scene.
 
 ### Controls
 
-| Action | Keyboard | On-screen control |
+| Action | Keyboard | Touch / mouse |
 |---|---|---|
-| Play the drum | `Space` or `←` | Drum button |
-| Play the bell | `Enter` or `→` | Bell button |
-| Rescue a frozen villager | `Space` or `Enter` | Tap/click the villager |
-| Pause or resume | — | Pause button |
-| Return to the menu | — | Home button |
+| Play drum | Space or Left Arrow | Drum button |
+| Play bell | Enter or Right Arrow | Bell button |
+| Rescue a frozen villager | Space or Enter | Tap/click the villager |
+| Pause / resume | — | Pause button |
+| Return to menu | — | Home button |
 | Toggle sound | — | Sound button |
 
-The on-screen controls support touch input on mobile devices.
+---
 
-## Game Features
+## 3. Stages and difficulty
 
-- **Rhythm-based gameplay:** Match drum and bell prompts to the beat.
-- **Three difficulty settings:** Easy, Normal, and Hard.
-- **Four themed stages:** Mohács Village, Market Town, River City, and Castle City.
-- **Progressive challenge:** Rhythm patterns become faster and more demanding as the game progresses.
-- **Winter Monster encounter:** Face the monster in the final boss sequence and break its incoming snowballs by keeping the rhythm.
-- **Villager rescue:** Free frozen villagers to push the monster back and earn bonus points.
-- **Spring Rush:** Trigger a short bonus period after rescuing a villager.
-- **Combo rewards:** Build a streak to earn extra points, welcome more busós, and recover a heart.
-- **Golden marks:** Special rhythm marks award bonus points and restore a heart.
-- **Progress and score records:** Completed stages and best scores are saved locally in the browser.
-- **Festival finale:** Earn stage rewards, complete the final level, and save a spring-festival postcard.
-- **Responsive play:** Use keyboard controls on a computer or on-screen buttons on a touch device.
+### Stages
 
-## Levels
-
-| Stage | Location | Reward |
+| Stage | Game environment | Reward |
 |---|---|---|
 | 1 | Mohács Village | Festival medal |
 | 2 | Market Town | Festival medal |
 | 3 | River City | Trophy |
 | 4 | Castle City | Crown |
 
-Complete a stage to unlock the next one. The final stage ends with the Winter Monster boss encounter.
+The stages provide different visual environments and a sense of progression. The final stage includes the boss-style showdown.
 
-## Technology
+### Difficulty
 
-Busó Bash is built with browser-native web technologies:
+| Mode | Rhythm beat interval | Note speed | Timing window |
+|---|---:|---:|---:|
+| Easy | 0.65 seconds | 270 | ±0.42 seconds |
+| Normal | 0.52 seconds | 320 | ±0.38 seconds |
+| Hard | 0.43 seconds | 380 | ±0.28 seconds |
 
-- **HTML5** — page structure and interface
-- **CSS3** — layout, styling, and responsive controls
-- **JavaScript (ES modules)** — game logic, input handling, scoring, and progression
-- **Canvas 2D** — game world, characters, animation, and visual effects
-- **Web Audio API** — generated music and sound effects
-- **Local Storage** — saves unlocked stage progress and best scores on the player's device
+Hard mode also uses tighter rhythm patterns. The timing window is the allowed difference between the scheduled note time and the player's input time.
 
-The project uses no external JavaScript framework and requires no build step.
+---
 
-## Run Locally
+## 4. How the game is built
 
-You can run the game using a local web server.
+Busó Bash is a **client-side web game**. It uses browser APIs directly and does not require a server-side application, database, JavaScript framework or package installation.
 
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Start a local server:
+### Technology used
 
-   ```bash
-   python -m http.server 8000
-   ```
+| Technology | How it is used |
+|---|---|
+| HTML5 | Defines the page, game canvas, buttons, menus and help dialog. |
+| CSS3 | Styles the interface, positions controls and adapts the controls for smaller screens. |
+| JavaScript ES modules | Separates the game into modules and implements game rules, input, timing and progression. |
+| Canvas 2D API | Draws the game world, characters, rhythm notes, animations and visual effects. |
+| Web Audio API | Generates the music and most sound effects in the browser. |
+| Local Storage | Saves unlocked stage progress and best scores on the player's browser. |
 
-4. Open the following address in your browser:
+### Code architecture
 
-   ```text
-   http://localhost:8000
-   ```
+The code is separated by responsibility so that the main game logic, rhythm data, artwork and audio can be understood and maintained independently.
 
-> Because the game uses JavaScript modules and local assets, run it through a local web server rather than opening `index.html` directly.
+**index.html — Page and interface**
+- Creates the main canvas used to render the game.
+- Defines the Drum, Bell, Home, Pause and Sound buttons.
+- Contains the menus for choosing difficulty and stages.
+- Provides the instructions dialog.
+- Loads js/main.js as a JavaScript module.
 
-## Project Structure
+**style.css — Presentation and responsive layout**
+- Styles buttons, menus, the help dialog and game controls.
+- Uses viewport-based sizing and media queries to adapt the controls to mobile screens.
+- Keeps the game canvas fitted to the browser window.
 
-```text
+**js/main.js — Main game engine**
+- Coordinates the game states: splash/title, introduction, running, won and lost.
+- Reads keyboard, pointer and button input.
+- Runs the animation and rendering loop with requestAnimationFrame().
+- Tracks score, combo, hearts, stage progress, rescues, bonuses and win/loss conditions.
+- Draws the moving rhythm notes and checks whether player input matches the expected note.
+- Handles stage unlocking and browser-based score/progress saving.
+- Adjusts the canvas for screen size and device pixel ratio.
+
+**js/level.js — Rhythm and level generation**
+- Stores the drum/bell rhythm patterns.
+- Generates the sequence of notes for each stage.
+- Uses a shared beat interval to schedule notes.
+- Changes rhythm timing and pattern spacing for difficulty settings.
+
+**js/art.js — Canvas artwork**
+- Draws the busó character, Winter Monster, villagers, houses, trees and scenery using Canvas 2D drawing operations.
+- Creates reusable character sprites on off-screen canvases.
+- Animates character movement and changes the scenery as the game moves from winter towards spring.
+
+**js/audio.js — Music and sound**
+- Creates and manages the browser's AudioContext.
+- Uses oscillators, gain nodes, filters and generated noise to create drum, bell, music and game-effect sounds.
+- Schedules musical notes against the audio clock.
+- Provides pause, resume and mute controls.
+- Plays the included assets/laugh.mp3 file for the Winter Monster's laugh.
+
+### How rhythm matching works
+
+1. The level module creates a sequence of notes. Each note has a scheduled time, a type (drum or bell) and a result state.
+2. The main module moves each note across the canvas according to its scheduled time and the selected note speed.
+3. When the player presses a control, the game reads the audio clock and compensates for the browser's reported audio output latency where available.
+4. It searches for the closest unplayed note inside the selected timing window.
+5. If the input type matches the note, the note is marked as a hit and the score/combo are updated. A wrong type or missed timing is treated as a miss.
+6. A sufficiently close hit is classified as **Perfect** and earns more points than a regular hit.
+
+This separates the rhythm schedule from the visual position of the notes and helps keep the gameplay aligned with the generated music.
+
+### How the visuals work
+
+The game uses a single HTML canvas for its main scene. The requestAnimationFrame() loop repeatedly updates the game and redraws the scene. Scenery scrolls during play, while characters, particles, snow, flowers and other effects are drawn as the game state changes.
+
+Character artwork is drawn into reusable off-screen canvas sprites. This avoids rebuilding every detailed character shape from scratch on every frame. The canvas is scaled to fit the screen, and the game includes a reduced-motion preference check for screen shake and pulse effects.
+
+### How audio works
+
+The game creates its music and most effects at runtime using the Web Audio API rather than loading separate music tracks. Oscillators generate tones, gain nodes shape their volume over time, and filters/noise create percussive textures. The audio clock is also used as the timing reference for rhythm input. The separate monster-laugh audio file is loaded from the assets folder.
+
+### How progress is saved
+
+The game uses browser localStorage:
+- busoCleared stores the number of stages cleared.
+- busoBest-<mode> stores the best score for a difficulty mode.
+
+This information stays in the player's browser. There is no account system or online leaderboard, and clearing browser site data may erase the saved progress.
+
+---
+
+## 5. Run the project locally
+
+### Requirements
+- A computer with a modern browser (Chrome, Edge, Firefox or another browser that supports Canvas 2D, ES modules and Web Audio).
+- Python installed, or another simple local HTTP server.
+
+### Option A — Clone with Git
+
+Open a terminal and run:
+
+~~~bash
+git clone https://github.com/RR1Gupta/buso-bash.git
+cd buso-bash
+python -m http.server 8000
+~~~
+
+Then open:
+
+~~~text
+http://localhost:8000
+~~~
+
+### Option B — Download ZIP
+
+1. Open the [GitHub repository](https://github.com/RR1Gupta/buso-bash).
+2. Select **Code → Download ZIP**.
+3. Extract the ZIP file.
+4. Open a terminal inside the extracted buso-bash folder.
+5. Run:
+
+~~~bash
+python -m http.server 8000
+~~~
+
+6. Visit http://localhost:8000 in your browser.
+
+**Important:** Do not open index.html directly using a file:// URL. The project uses JavaScript ES modules, so it should be served over a local HTTP server.
+
+There is no npm install, compilation or bundling step.
+
+---
+
+## 6. Project structure
+
+~~~text
 buso-bash/
 ├── index.html
 ├── style.css
@@ -107,26 +237,38 @@ buso-bash/
     ├── level.js
     ├── art.js
     └── audio.js
-```
+~~~
 
-| File | Description |
-|---|---|
-| `index.html` | Main page, game canvas, controls, and instructions dialog |
-| `style.css` | Game interface and responsive control styling |
-| `js/main.js` | Main game loop, input, scoring, stages, and progression |
-| `js/level.js` | Rhythm patterns and level timing |
-| `js/art.js` | Canvas-drawn characters, monster, buildings, and scenery |
-| `js/audio.js` | Music generation and sound effects |
-| `assets/laugh.mp3` | Winter Monster laugh sound |
+---
 
-## Credits
+## 7. Project significance and learning outcomes
 
-- Inspired by **Busójárás**, the traditional carnival of Mohács, Hungary.
-- The game's visual artwork is drawn programmatically using Canvas 2D.
-- Music and most sound effects are generated with the Web Audio API.
-- The monster laugh audio asset is included in `assets/laugh.mp3` and is credited in the original project materials to the Freesound community.
-- AI tools were used as development assistance.
+Busó Bash combines a small interactive game with a cultural-learning theme. Its purpose is not only to entertain, but also to introduce players to a lesser-known European cultural celebration through an accessible browser experience.
 
-## License
+The project demonstrates practical use of:
+- **Game development fundamentals:** game states, animation loops, timing checks, scoring, difficulty and progression.
+- **JavaScript programming:** ES module imports/exports, arrays, objects, event listeners, functions and browser APIs.
+- **Real-time interaction:** mapping keyboard and touch input to timed events.
+- **Audio programming:** generating sound with oscillators, filters and gain nodes, and coordinating sound with gameplay.
+- **Computer graphics:** drawing vector-style characters and environments, sprite reuse, animation and particle effects with Canvas 2D.
+- **Responsive web development:** adapting controls and canvas rendering to desktop and mobile screen sizes.
+- **Browser storage:** preserving local progress and high scores without a backend.
+- **Cultural awareness:** translating elements of a real community tradition into a respectful, clearly identified creative interpretation.
 
-This project is distributed under the MIT License. See the [`LICENSE`](LICENSE) file for details.
+---
+
+## 8. Credits and acknowledgements
+
+- **Cultural inspiration:** Busójárás of Mohács, Hungary. Read the [UNESCO cultural heritage entry](https://ich.unesco.org/en/RL/busojaras-at-mohacs-masked-end-of-winter-carnival-custom-00252).
+- **Artwork:** The game's characters and scenery are drawn programmatically in the project's Canvas 2D code.
+- **Music and sound effects:** Most sounds are generated in the browser using the Web Audio API.
+- **Monster laugh:** The audio file is included at assets/laugh.mp3. Please retain and check the original asset attribution/licence information when redistributing it.
+- **Development assistance:** AI tools were used as development assistance. The project source code is maintained in this repository.
+
+---
+
+## 9. Author and licence
+
+**Created by: Riya Rajkumar Gupta**
+
+This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.
